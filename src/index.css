@@ -1,18 +1,35 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Bebas Neue", "Inter", system-ui, sans-serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-sans: "Barlow Condensed", "Inter", sans-serif;
   
-  --color-netflix-red: #E50914;
-  --color-netflix-red-hover: #F40612;
-  --color-netflix-dark: #141414;
+  --color-ea-dark: #0a0a0f;
+  --color-ea-neon: #c8ff00;
+  --color-ea-blue: #00aaff;
+  --color-ea-gray: #12121a;
+  --color-ea-light-gray: #1a1a26;
 }
 
 body {
-  background-color: #000;
+  background-color: #0a0a0f;
   color: #fff;
   font-family: var(--font-sans);
   overflow-x: hidden;
 }
+
+/* Custom glow effects and styling */
+.neon-glow-hover {
+  transition: all 0.3s ease-in-out;
+}
+.neon-glow-hover:hover {
+  box-shadow: 0 0 15px rgba(200, 255, 0, 0.4);
+  border-color: #c8ff00;
+}
+
+.blue-glow-hover:hover {
+  box-shadow: 0 0 15px rgba(0, 170, 255, 0.4);
+  border-color: #00aaff;
+}
+
